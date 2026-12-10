@@ -1,0 +1,38 @@
+{
+  "name": "晶晶BABY",
+  "message": "I LOVE SOOOOOOO MUCH",
+  "removed": [
+    "default-1",
+    "default-2",
+    "default-3",
+    "default-4",
+    "default-5",
+    "default-6",
+    "default-7",
+    "default-8"
+  ],
+  "photos": [
+    {
+      "name": "照片 1",
+      "data": "./preset/photo-1.jpg"
+    },
+    {
+      "name": "照片 2",
+      "data": "./preset/photo-2.png"
+    },
+    {
+      "name": "照片 3",
+      "data": "./preset/photo-3.png"
+    },
+    {
+      "name": "照片 4",
+      "data": "./preset/photo-4.png"
+    },
+    {
+      "name": "照片 5",
+      "data": "./preset/photo-5.jpg"
+    }
+  ],
+  "audioName": "",
+  "hasAudio": false
+}
